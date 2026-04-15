@@ -1,0 +1,40 @@
+.objectDetailsForm {
+  display: grid;
+  gap: 16px;
+}
+
+.objectDetailsForm__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  button {
+    width: auto;
+    min-width: 140px;
+    margin: 0;
+  }
+}
+
+.objectDetailsForm__itemCard {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+.objectDetailsForm__subHeader {
+  margin-top: 8px;
+}
+
+.objectDetailsForm__stageCard {
+  border: 1px dashed #d1d5db;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.objectDetailsForm__empty {
+  color: #6b7280;
+  margin: 6px 0;
+}
